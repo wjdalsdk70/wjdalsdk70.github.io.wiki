@@ -1,7 +1,7 @@
 ---
 title: AWS Cognito + Spring Security 6
 description: "AWS Cognito + Spring Security 6: 완벽한 인증/인가 모듈 구축 가이드"
-date: 2026-01-23 09:00:00 +0900
+date: "2026-01-23T09:00:00+09:00"
 categories:
   - BE
 tags:
@@ -9,6 +9,7 @@ tags:
   - SpringBoot
 ---
 <img width="703" height="529" alt="image 4" src="https://github.com/user-attachments/assets/521bc688-2db3-4da2-9fe6-287c149488ae" />
+![설명](https://github.com/user-attachments/assets/521bc688-2db3-4da2-9fe6-287c149488ae)
 ### 🏗️ 핵심 아키텍처 포인트
 
 ### 1. 로그인 분리 및 CustomOidcUserService
