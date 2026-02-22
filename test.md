@@ -13,3 +13,11 @@ date: "2026-01-23T09:00:00+09:00"
 > **"람다 트리거 버전 확인"** 액세스 토큰(Access Token)에 커스텀 클레임을 추가하려면 반드시 **Pre Token Generation v2.0**을 선택해야 합니다. v1.0은 ID 토큰만 수정 가능하므로 주의하세요!
 
 > **"Spring Security 인가 설정"** `CustomJwtAuthenticationConverter`를 만들 때, `cognito:groups`는 리스트 형태이므로 이를 `ROLE_ADMIN`, `ROLE_USER` 형태의 `SimpleGrantedAuthority`로 변환해주는 매핑 로직이 필수입니다.
+
+### 🏗️ 핵심 아키텍처 포인트
+
+### 1. 로그인 분리 및 CustomOidcUserService
+
+> **"람다 트리거 버전 확인"** 액세스 토큰(Access Token)에 커스텀 클레임을 추가하려면 반드시 **Pre Token Generation v2.0**을 선택해야 합니다. v1.0은 ID 토큰만 수정 가능하므로 주의하세요!
+
+> **"Spring Security 인가 설정"** `CustomJwtAuthenticationConverter`를 만들 때, `cognito:groups`는 리스트 형태이므로 이를 `ROLE_ADMIN`, `ROLE_USER` 형태의 `SimpleGrantedAuthority`로 변환해주는 매핑 로직이 필수입니다.
