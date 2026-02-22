@@ -8,8 +8,9 @@ tags:
   - Cognito
   - SpringBoot
 ---
-<img width="703" height="529" alt="image 4" src="https://github.com/user-attachments/assets/521bc688-2db3-4da2-9fe6-287c149488ae" />
-![설명](https://github.com/user-attachments/assets/521bc688-2db3-4da2-9fe6-287c149488ae)
+
+![AWS Cognito + Spring Security 6 아키텍처](https://github.com/user-attachments/assets/521bc688-2db3-4da2-9fe6-287c149488ae)
+
 ### 🏗️ 핵심 아키텍처 포인트
 
 ### 1. 로그인 분리 및 CustomOidcUserService
